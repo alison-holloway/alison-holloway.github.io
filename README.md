@@ -60,12 +60,13 @@ alison-holloway.github.io/
 ├── _layouts/
 │   ├── default.html         # Main layout with navigation
 │   └── portfolio_item.html  # Portfolio project layout
-├── _portfolio/              # Portfolio items (18 items, plus sample PDFs)
+├── _portfolio/              # Portfolio items (19 items, plus sample PDFs)
 │   ├── ocne2_*.md           # Oracle Cloud Native Environment 2 docs
 │   ├── ol_*.md              # Oracle Linux guides
 │   ├── microk8s_*.md        # Independent guides
 │   ├── *_fine_tuning.md     # AI fine-tuning projects
 │   ├── rag_cli_project.md   # RAG CLI project
+│   ├── docs_impact.md       # docs-impact: MCP server and docs workflow
 │   ├── portfolio_site.md    # This site
 │   ├── underground_php.md   # Co-authored book
 │   └── *.pdf                # Sample PDFs linked from portfolio items
@@ -96,6 +97,7 @@ alison-holloway.github.io/
 ### GitHub Projects
 - This Portfolio Site
 - RAG CLI
+- docs-impact: Keeping Help Content in Step with the Product
 - Kubernetes Assistant: Fine-Tuned LLM
 - Oracle Cloud Native Environment Assistant: Fine-Tuned LLM
 
