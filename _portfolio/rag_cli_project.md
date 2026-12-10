@@ -46,4 +46,4 @@ Documents are chunked and embedded using `BAAI/bge-small-en-v1.5` from sentence-
 
 The repo also includes [docs-impact](/portfolio/docs_impact/), an MCP server and AI workflow that spots product changes affecting the docs and drafts updates for approval, and several standalone tools: an HTML documentation scraper, a DITA-aware semantic chunker (built for Oracle documentation), an embedding model benchmarker, and migration utilities for switching between embedding models.
 
-Requires Python 3.12 or 3.13. Python 3.14 is not supported, and Intel Mac users have constraints around onnxruntime.
+Requires Python 3.10–3.13 (3.12 recommended). Python 3.14 is not supported. Intel Mac users need Python 3.12 specifically; 3.13 wheels are unavailable for x86_64. The CLI, API, and web UI are verified on macOS and Ubuntu Linux. The desktop app is macOS-only.
