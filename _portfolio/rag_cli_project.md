@@ -44,6 +44,6 @@ The same core engine is available through four different interfaces, depending o
 
 Documents are chunked and embedded using `BAAI/bge-small-en-v1.5` from sentence-transformers. Embeddings are stored in ChromaDB with persistence between sessions.
 
-The repo also includes several standalone tools: an HTML documentation scraper, a DITA-aware semantic chunker (built for Oracle documentation), an embedding model benchmarker, and migration utilities for switching between embedding models.
+The repo also includes [docs-impact](/portfolio/docs_impact/), an MCP server and AI workflow that spots product changes affecting the docs and drafts updates for approval, and several standalone tools: an HTML documentation scraper, a DITA-aware semantic chunker (built for Oracle documentation), an embedding model benchmarker, and migration utilities for switching between embedding models.
 
 Requires Python 3.12 or 3.13. Python 3.14 is not supported, and Intel Mac users have constraints around onnxruntime.
